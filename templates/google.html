@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .center-text{
+            text-align: center;
+        }
+    </style>
+        <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body-google-home">
+    <button onclick="myFunction()" class="button_1">Тест</button>
+        <div class="filter-bar">
+                <input type="text" id="searchInput" placeholder="🔍 Поиск ...">
+        </div>
+    
+    
+
+     <div class="google-catalog">
+        <!-- 1-я карточка -->
+        <div class="google-cards">
+            <img src="{{ url_for('static', filename='images/porno.png')}}" class="porno-logo">
+        </div>
+        
+        <!-- 2-я карточка -->
+        <div class="google-cards">
+            <img src="{{ url_for('static', filename='images/porno.png')}}" class="porno-logo">
+        </div>
+
+        <!-- 3-я карточка -->
+        <div class="google-cards">
+            <img src="{{ url_for('static', filename='images/porno.png')}}" class="porno-logo">
+        </div>
+
+        <!-- 4-я карточка -->
+        <div class="google-cards">
+            <img src="{{ url_for('static', filename='images/porno.png')}}" class="porno-logo">
+        </div>
+        
+        <!-- 5-я карточка -->
+        <div class="google-cards">
+            <img src="{{ url_for('static', filename='images/porno.png')}}" class="porno-logo">
+        </div>
+    </div>
+    
+    
+    
+    
+    
+    
+    <script src="{{url_for('static', filename='script.js')}}"></script>
+</body>
+</html>

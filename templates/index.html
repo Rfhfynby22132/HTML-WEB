@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 15</title>
+    <style>
+        .center-text{
+            text-align: center;
+        }
+    </style>
+        <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body>
+
+    <div class="home">
+        <div class="home-prilog">
+            <div class="home-island"></div>
+            
+
+            <div class="google"></div>
+
+            <div class="home-lowerprilog">
+                <!--Создание логотипов-->
+                <div class="google-card">
+                    <a href="{{url_for('google')}}">
+                    <img src="{{ url_for('static', filename ='images/logo.png') }}" class="google-logo">
+                    </a>
+                </div>
+                    
+                <div class="google-card">
+                    <img src="{{ url_for('static', filename='images/logoozon.png') }}" class="ozon-logo">
+                </div>
+
+                <div class="google-card">
+                    <span style="font-size: 24px;">✈️</span>
+                </div>
+
+                <div class="google-card">
+                    <span style="font-size: 24px;">📞</span>
+                </div>
+            </div>
+        
+
+
+        </div>
+    </div>
+    
+                
+
+
+    
+
+</body>
+</html>
