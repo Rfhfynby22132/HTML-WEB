@@ -5,8 +5,8 @@
     justify-content: center;
     min-height: 100vh;
     margin: 0px;
-    background-color: #5556573a;
-    color: black;
+    background-color: #F5F5F7;
+    color: #1D1D1F;
     padding: 25px;
     font-size: 25px;
     transition: background-color 0.3s ease, color 0.3s ease;
@@ -22,8 +22,8 @@
 
 
 .dark-mode{
-    background-color: black;
-    color: #5556573a;
+    background-color: #1D1D1F;
+    color: #F5F5F7;
 }
 
 
@@ -83,6 +83,9 @@
     flex-shrink: 0;
 }
 
+.google-card:hover{
+    transform: scale(1.2);
+}
 
 .google-cards{
     width: 100px;
@@ -130,6 +133,7 @@
     gap: 40px;
     max-width: 900px;
     margin-top: 40px;
+    
 }
 
 .google-producks{
@@ -156,8 +160,10 @@
     border-radius: 30px;
     padding: 10px 24px;
     font-size: 10px;
-    margin-bottom: 30px;
     transition: background-color 0.2s;
+    position: absolute;
+    top:20px;
+    right: 20px;
 }
 
 .button_1:hover{
